@@ -9,13 +9,13 @@
 </p>
 
 ### 👨‍💻 About Me
-I'm a **19-year-old Software Engineering student**. I spend my time building web applications and exploring the modern JavaScript ecosystem.
+I'm a **20-year-old Software Engineering student**. I spend my time building web applications.
 
-- 🔭 **Current Focus:** Working on a side project & mastering full-stack architectures.
-- 🌱 **Learning:** **PostgreSQL** and Deepening my knowledge in **Next.js**, **Backend Systems**, and **AI Implementation**.
+- 🔭 **Current Focus:** Working on a university course project and a side project.
+- 🌱 **Learning:** Deepening my knowledge in, **Backend Systems**, and **AI Implementation**.
 - 🤖 **AI Journey:** Learning how to leverage LLMs for coding efficiency and integrating AI APIs into my projects.
 - 🎓 **Education:** Software Engineering Student.
-- ⚡ **Fun Fact:** I'm probably debugging something right now.
+- ⚡ **Fun Fact:** I'm probably in the gym right now.
 
 ---
 
