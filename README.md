@@ -4,9 +4,6 @@
 
 <h1 align="center">Hi, I'm Tamem! 👋</h1>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DevTamem&label=Profile%20Views&color=blue&style=flat" alt="DevTamem" />
-</p>
 
 ### 👨‍💻 About Me
 I'm a **20-year-old Software Engineering student**. I spend my time building web applications.
