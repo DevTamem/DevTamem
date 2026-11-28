@@ -11,7 +11,6 @@ I'm a **20-year-old Software Engineering student**. I spend my time building web
 - 🔭 **Current Focus:** Working on a university course project and a side project.
 - 🌱 **Learning:** Deepening my knowledge in, **Backend Systems**, and **AI Implementation**.
 - 🤖 **AI Journey:** Learning how to leverage LLMs for coding efficiency and integrating AI APIs into my projects.
-- 🎓 **Education:** Software Engineering Student.
 - ⚡ **Fun Fact:** I'm probably in the gym right now.
 
 ---
