@@ -9,9 +9,19 @@
 ### 👨‍💻 About Me
 I'm a **20-year-old Software Engineering student**. I spend my time building web applications.
 
-- 🔭 **Current Focus:** Working on a university course project and a side project.
+- 🔭 **Current Focus:** Building interactive web tools and local AI workflows.
 - 🌱 **Learning:** Deepening my knowledge in **Backend Systems** and **AI Implementation**.
 - 🤖 **AI Journey:** Learning how to leverage LLMs for coding efficiency and integrating AI APIs into my projects.
+
+### Projects
+
+| Project | What it is | Links |
+| :--- | :--- | :--- |
+| **Squash UI** | Open-source React library of physics-based and scroll-driven primitives. | [Live](https://squash-ui.vercel.app) · [Repo](https://github.com/DevTamem/squash-ui) |
+| **CreatureAgent** | 3D virtual office web app for orchestrating local CLI coding agents. | [Repo](https://github.com/DevTamem/CreatureAgent) |
+| **Line** | Continuous scroll-driven interactive motion graphics experience. | [Live](https://liine.vercel.app) · [Repo](https://github.com/DevTamem/Line) |
+| **Bezier** | Monochrome scroll-driven sequel to Line. | [Live](https://bezier-line.vercel.app) · [Repo](https://github.com/DevTamem/bezier) |
+
 ---
 
 <p align="center">
