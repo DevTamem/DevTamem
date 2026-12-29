@@ -20,7 +20,7 @@ I'm a **20-year-old Software Engineering student**. I spend my time building web
 | **Squash UI** | Open-source React library of physics-based and scroll-driven primitives. | [Live](https://squash-ui.vercel.app) · [Repo](https://github.com/DevTamem/squash-ui) |
 | **Beck** | Lightweight Windows voice assistant built with Rust/Tauri, offline TTS, and MCP integrations. | [Repo](https://github.com/DevTamem/beck) |
 | **CreatureAgent** | 3D virtual office web app for orchestrating local CLI coding agents. | [Repo](https://github.com/DevTamem/CreatureAgent) |
-| **CampuFix** | University campus maintenance platform *(backend only)*. | [Repo](https://github.com/nexora-CampuFix/CampuFix) |
+| **CampuFix** | Developed a university campus maintenance platform for a course project *(backend only)*. | [Repo](https://github.com/nexora-CampuFix/CampuFix) |
 | **Line** | Continuous scroll-driven interactive motion graphics experience. | [Live](https://liine.vercel.app) · [Repo](https://github.com/DevTamem/Line) |
 | **Bezier** | Monochrome scroll-driven sequel to Line. | [Live](https://bezier-line.vercel.app) · [Repo](https://github.com/DevTamem/bezier) |
 
